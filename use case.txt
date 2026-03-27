@@ -1,0 +1,9 @@
+📊 6. How to Use This in Jira
+
+In Jira Software:
+
+Create Epics → Add above epics
+Create Stories under each Epic
+Link Test Cases (via plugins like Xray/TestRail)
+Attach Wireframes as documents
+Use RTM for QA tracking

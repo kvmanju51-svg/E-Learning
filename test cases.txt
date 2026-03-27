@@ -1,0 +1,34 @@
+4. TEST CASES
+🔹 Test Case 1: User Registration
+Test ID: TC_001
+Scenario: Register new user
+Steps:
+Enter email & password
+Click Sign Up
+Expected Result:
+User account created
+Verification email sent
+🔹 Test Case 2: Course Purchase
+Test ID: TC_002
+Steps:
+Select course
+Click Buy
+Complete payment
+Expected Result:
+Payment successful
+Course added to dashboard
+🔹 Test Case 3: Video Playback
+Test ID: TC_003
+Steps:
+Open course
+Play video
+Expected Result:
+Video plays without buffering issues
+🔹 Test Case 4: Quiz Submission
+Test ID: TC_004
+Steps:
+Start quiz
+Submit answers
+Expected Result:
+Score displayed
+Result stored

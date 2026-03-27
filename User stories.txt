@@ -1,0 +1,64 @@
+1. EPICS (High-Level Features)
+🎯 Core Epics
+User Management
+Course Management
+Course Consumption (Student Learning)
+Assessment & Quiz
+Payment & Enrollment
+Progress Tracking & Analytics
+Notifications System
+Admin Dashboard
+🧑‍💻 2. USER STORIES (Jira-ready format)
+📌 Epic: User Management
+
+Story 1: User Registration
+
+As a user, I want to register so that I can access courses
+Acceptance Criteria:
+User can sign up with email/password
+Email verification required
+Error shown for duplicate email
+
+Story 2: Login
+
+As a user, I want to log in securely
+Acceptance Criteria:
+Valid credentials allow login
+Invalid credentials show error
+“Forgot Password” option available
+📌 Epic: Course Management
+
+Story 3: Create Course (Instructor)
+
+As an instructor, I want to create a course
+Acceptance Criteria:
+Add title, description, category
+Upload videos
+Save as draft/publish
+📌 Epic: Course Consumption
+
+Story 4: Watch Video
+
+As a student, I want to watch lessons
+Acceptance Criteria:
+Video loads properly
+Resume playback works
+Playback speed control available
+📌 Epic: Payment
+
+Story 5: Purchase Course
+
+As a user, I want to pay for a course
+Acceptance Criteria:
+Payment gateway integration
+Success/failure handling
+Receipt generated
+📌 Epic: Assessment
+
+Story 6: Take Quiz
+
+As a student, I want to attempt quizzes
+Acceptance Criteria:
+Multiple question types
+Score displayed
+Pass/fail logic

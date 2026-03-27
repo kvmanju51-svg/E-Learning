@@ -1,0 +1,8 @@
+5. RTM (Requirement Traceability Matrix)
+Requirement ID	Requirement Description	User Story	Test Case
+R1	User Registration	Story 1	TC_001
+R2	Login	Story 2	TC_Login
+R3	Course Creation	Story 3	TC_Course_Create
+R4	Video Playback	Story 4	TC_003
+R5	Payment	Story 5	TC_002
+R6	Quiz	Story 6	TC_004
